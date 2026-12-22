@@ -1,0 +1,28 @@
+Results summary (19 paired scenes, iPhone 17, laptop CPU: AMD Ryzen 5 7535HS, 32 GB RAM)
+
+Table I. Synthetic scene (1280 x 720, known depth)
+  Method              Subject sharpness   Background sharpness   Red value in ring
+  Original            401                 2100.8                 30.0
+  Basic blur          401                 0.8                    44.7
+  Ours (anti-halo)    401                 0.8                    32.7
+  -> about 80% less colour leak than basic blur
+
+Table II. Average time per photo (19 photos, 1280 px long side)
+  Model    Parameters   Depth (s)   Blur (s)
+  Small    24.8M        1.73        0.77
+  Base     97.5M        3.89        0.74
+
+Table III. Versus the iPhone 17 portrait mode (both authors, rated separately)
+  Ours better: 7   Similar: 5   Phone better: 7   Total: 19
+  Objects (9):          ours 3, similar 1, phone 5
+  Ordinary portraits (4): ours 3, similar 1, phone 0
+  Hard portraits (6):   ours 1, similar 3, phone 2
+  The two raters agreed on all 19 scenes.
+
+Failure attribution (scenes where ours was not better: 12)
+  Part of the subject blurred: 9   Soft edges: 2   Distorted subject: 1
+  Inspected depth maps: thin parts (plush ears) and very dark clothing were
+  depth errors; a hand holding a sword towards the camera had correct depth
+  but was blurred by the distance-only blur rule.
+
+Per-scene labels: results/scores.csv

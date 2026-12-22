@@ -1,0 +1,6 @@
+transformers>=4.45
+torch
+pillow
+opencv-python
+numpy
+pillow-heif

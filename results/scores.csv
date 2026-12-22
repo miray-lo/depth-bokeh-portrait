@@ -1,0 +1,20 @@
+﻿scene,rater_1133512,rater_1133508,final,category,notes
+scene01,phone,phone,phone,object,part of the subject blurred: small ears got background depth
+scene02,similar,similar,similar,object,soft edges on a thin strap
+scene03,ours,ours,ours,object,
+scene04,phone,phone,phone,object,subject looks distorted
+scene05,phone,phone,phone,object,soft edges on a flat printed cover
+scene06,ours,ours,ours,object,
+scene07,phone,phone,phone,object,part of the subject blurred
+scene08,ours,ours,ours,object,
+scene09,phone,phone,phone,object,part of the subject blurred
+scene10,ours,ours,ours,portrait,
+scene11,similar,similar,similar,hard,hand and sword nearer than the face are blurred (depth correct; blur rule)
+scene12,similar,similar,similar,hard,clothes blurred
+scene13,similar,similar,similar,portrait,body parts blurred
+scene14,ours,ours,ours,portrait,
+scene15,phone,phone,phone,hard,person in very dark clothes blurred (depth error)
+scene16,phone,phone,phone,hard,person behind in very dark clothes blurred (depth error)
+scene17,ours,ours,ours,portrait,
+scene18,ours,ours,ours,hard,
+scene19,similar,similar,similar,hard,part of the subject blurred
